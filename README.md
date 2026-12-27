@@ -1,5 +1,7 @@
-Samuel Ventura
+Hi, I'm Samuel, a senior full stack engineer based in Brazil.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samuelvm-ventura/)
+I build AI products and React Native apps that work with no signal. I've been writing software for five years, from the database to the last pixel.
 
-I'am a 27 years old Software Engineer based in Brazil.<br/> Currently undergraduating B.Sc in Computer Science.
+Most of my work is in private repositories. [pg-sync](https://github.com/lauz1n/pg-sync) is public: a Postgres cursor that doesn't lose rows.
+
+[samuelventura.dev](https://samuelventura.dev) · [LinkedIn](https://www.linkedin.com/in/samuelvm-ventura/) · [hello@samuelventura.dev](mailto:hello@samuelventura.dev)
