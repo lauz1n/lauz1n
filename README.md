@@ -1,4 +1,4 @@
-Hi, I'm Samuel, a senior full stack engineer based in Brazil.
+Hi, I'm Samuel, a full stack engineer based in Brazil.
 
 I build AI products and React Native apps that work with no signal. I've been writing software for five years, from the database to the last pixel.
 
